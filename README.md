@@ -1,5 +1,9 @@
 # PrepIQ
 
+**Repository:** [https://github.com/BALAJIPASAM099/prepiq](https://github.com/BALAJIPASAM099/prepiq)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/BALAJIPASAM099/prepiq)
+
 An AI-powered, centralized platform for campus placement preparation. Students practise aptitude,
 coding and interviews, get their resume analysed and matched against job descriptions, and see
 everything consolidated into one Placement Readiness Score.
