@@ -1,5 +1,6 @@
 # PrepIQ
 
+**Live Demo:** [https://prepiq-dpz5.onrender.com](https://prepiq-dpz5.onrender.com)  
 **Repository:** [https://github.com/BALAJIPASAM099/prepiq](https://github.com/BALAJIPASAM099/prepiq)
 
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/BALAJIPASAM099/prepiq)
